@@ -1,0 +1,16 @@
+print("suma: ")
+numero_uno=5
+numero_dos=4
+resultado=numero_uno+numero_dos
+print(f"El resulado de la suma es:{resultado}")
+
+
+
+
+
+
+print("Potencia: ")
+numero_uno=5
+exponente=4
+resultado=numero_uno **exponente
+print(f"El resulado de la potencia es:{resultado}")

@@ -1,0 +1,5 @@
+nombre = input("Hola, introduce tu nombre: ")
+print("Genial ahora vamos a realizar la suma que tu quieras")
+numero_uno = input("Introduce tu primer numero: ")
+numero_dos = input("Intruduce tu segundo numero: ")
+print(numero_uno + numero_dos)
